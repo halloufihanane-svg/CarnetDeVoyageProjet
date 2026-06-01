@@ -10,7 +10,7 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Text("Bienvenu au Club Framissima Royal Tafoukt Agadir Resort & Spa")
+            Text("Bienvenue au Club Framissima Royal Tafoukt Agadir Resort & Spa")
                 .bold()
                 .font(.title)
                 .foregroundStyle(.red)
@@ -18,6 +18,11 @@ struct ContentView: View {
             
             Image(systemName: "heart.fill")
                             .padding()
+            
+            Image(.clubAgadir)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(height: 100)
         }
         .padding()
     }
