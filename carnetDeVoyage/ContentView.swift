@@ -15,7 +15,9 @@ struct ContentView: View {
                 .font(.title)
                 .foregroundStyle(.red)
                 .padding()
-    
+            
+            Image(systemName: "heart.fill")
+                            .padding()
         }
         .padding()
     }
