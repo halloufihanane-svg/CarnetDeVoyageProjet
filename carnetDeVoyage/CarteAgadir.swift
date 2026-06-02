@@ -18,7 +18,7 @@ struct CarteAgadir: View {
                 .padding()
             
             RoundedRectangle(cornerRadius: 30)
-                .fill(LinearGradient(colors: [.red, .background, .yellow], startPoint: .top, endPoint: .bottom)
+                .fill(LinearGradient(colors: [.red, .background], startPoint: .trailing, endPoint: .leading)
         )
                 .frame(width: 300, height: 245)
                 .overlay(alignment: .center) {
@@ -39,6 +39,27 @@ struct CarteAgadir: View {
                     
                 }
                 .frame(maxWidth: .infinity)
+            
+            RoundedRectangle(cornerRadius: 30)
+                .fill(LinearGradient(colors: [.vertClair, .bleuTurquoise], startPoint: .leading, endPoint: .trailing)
+        )
+                .frame(width: 300, height: 245)
+                .overlay(alignment: .center) {
+                    Image(systemName: "leaf.fill")
+                        .font(.largeTitle)
+                        .foregroundStyle(.white)
+                    
+                }
+            RoundedRectangle(cornerRadius: 30)
+                .fill(LinearGradient(colors: [.bleuCiel, .bleuFonce], startPoint: .trailing, endPoint: .leading)
+        )
+                .frame(width: 300, height: 245)
+                .overlay(alignment: .center) {
+                    Image(systemName: "snowflake")
+                        .font(.largeTitle)
+                        .foregroundStyle(.white)
+                    
+                }
                          
             }
                 
