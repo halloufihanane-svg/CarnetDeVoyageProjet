@@ -40,8 +40,11 @@ struct ListLieuCliquable: View {
 //                        }
                     }
 //                }
+                    
             }
-            
+                .onDelete { indexSet in
+                    listeLieux.remove(atOffsets: indexSet)
+                }
         }
         
         
