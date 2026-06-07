@@ -10,6 +10,7 @@ import SwiftUI
 struct ListLieuCliquable: View {
     @State private var listeLieux: [Lieu] = Lieu.exemples
     @State private var recherche = ""
+    @State private var afficheForm = false
     
     var body: some View {
         
@@ -47,6 +48,9 @@ struct ListLieuCliquable: View {
                 }
         }
         
+            .sheet(isPresented: $afficheForm) {
+                Text("ajouter une destiantion")
+            }
         
     }
 }
